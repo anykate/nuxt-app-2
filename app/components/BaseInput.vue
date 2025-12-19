@@ -14,7 +14,7 @@ const updateInput = (event) => {
     <input
       @input="updateInput"
       :value="modelValue"
-      :type="typeof type === 'undefined' ? type : 'text'"
+      :type="typeof type === 'undefined' ? 'text' : type"
       name=""
       :placeholder="placeholder"
       id=""
